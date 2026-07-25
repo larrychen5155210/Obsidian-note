@@ -122,4 +122,5 @@ GTFOBins 是一個精心策劃的 Unix 二進制檔案列表，這些檔案可�
     *   [[SoSimple]]（利用 `sudo -u steven service ../../bin/bash` 切換使用者；隨後利用不存在的 `/opt/tools/server-health.sh` 腳本取得 `root` 權限）。
     *   [[Potato]]（利用 Sudo 權限 `(ALL : ALL) /bin/nice /notes/*` 中的萬用字元與路徑走訪漏洞，執行 `sudo /bin/nice /notes/../bin/bash` 或呼叫家目錄的可執行腳本提權至 `root`）。
     *   [[Beyond]]（利用 `sudo git branch --help config` 進入分頁器，輸入 `!/bin/bash` 成功提權至 `root`）。
+    *   [[OSCP-A]]（切換帳號至 `chloe` 後執行 `sudo -l` 發現具備 `(ALL : ALL) ALL` 權限，直接使用 `sudo su` 切換至 `root` 權限）。
 

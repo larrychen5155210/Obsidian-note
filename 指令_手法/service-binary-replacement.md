@@ -77,4 +77,5 @@
 
 # 實戰關聯
 *   **靶機應用實例**：
+    *   [[OSCP-B]]（在 192.168.x.151 Windows 獨立主機上取得 `oscp\chris` 權限後，列出非系統服務發現以 `LocalSystem` 權限運行的 `KiteService` 服務。經檢查 `chris` 對其執行路徑 `C:\program files\Kite\KiteService.exe` 具備 `(M)` 修改寫入權限。攻擊者生成惡意的 `KiteService.exe`，替換該執行檔後利用 `net stop`/`net start KiteService` 成功觸發反彈 Shell 取得 `SYSTEM` 權限）。
     *   [[OSCP-C]]（在獲取普通用戶 `tim` 的 winrm shell 後，列舉系統服務發現 `GPGOrchestrator` 以 `LocalSystem` 權限運行，且普通用戶組對其執行檔 `C:\Program Files\MilleGPG5\GPGService.exe` 具有 `(M)` 修改權限。攻擊者生成同名的 msfvenom shell exe，替換原本的執行檔並利用 `net stop`/`net start` 重啟服務，成功取得系統最高的 `SYSTEM` 權限 Shell）。

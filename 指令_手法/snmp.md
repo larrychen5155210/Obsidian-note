@@ -6,6 +6,11 @@
 
 ## 🔍 漏洞成因與原理
 
+> [!NOTE] **SNMP 基礎知識**
+> *   **SNMP**：用於遠端管理及監控網路設備。
+> *   **一般資訊讀取**：一般的 SNMP 僅能讀取 CPU、RAM、DISK 等一般系統效能與狀態資訊。
+> *   **NET-SNMP Extend**：為 Linux 上最常見的 SNMP 實作。其具備的擴充機制允許管理員設定並透過 SNMP 執行自訂的腳本或程式。
+
 **SNMP (Simple Network Management Protocol，簡單網路管理協定)** 廣泛用於網路設備與伺服器的監控與管理。它使用 **社群字串 (Community String)** 作為基本的身份驗證機制。在許多環境中，管理員會忘記變更預設的唯讀社群字串（例如 `public`）或讀寫社群字串（例如 `private`）。
 
 如果 SNMP 服務暴露於外網，且使用弱密碼或預設社群字串，攻擊者便可透過 SNMP 查詢（如使用 `snmpwalk`）遞迴列舉出系統的敏感資訊，包含：
@@ -32,6 +37,11 @@ SNMP 主要運行在 UDP 161 端口。
 ---
 
 ### 2. 基本利用方法 (列舉與轉儲)
+在執行 `snmpwalk` 前，若系統缺少對應的 MIB 定義，可手動安裝 MIB 下載器：
+```bash
+sudo apt install snmp-mibs-downloader
+```
+
 一旦確認社群字串為 `public`，即可使用 `snmpwalk` 進行資訊列舉：
 
 *   **列舉所有系統進程命令行 (Process Parameters)**：
@@ -50,4 +60,5 @@ SNMP 主要運行在 UDP 161 端口。
 
 # 實戰關聯
 *   **靶機應用實例**：
+    *   [[OSCP-B]]（在列舉 Linux 獨立主機時，發現 192.168.x.149 開啟了 UDP 161 SNMP 服務。使用 `snmpwalk` 配合 `public` 社群字串查詢 `NET-SNMP-EXTEND-MIB` 物件，發現一項 `RESET` 擴充指令指向 `/home/john/RESET_PASSWD`。查詢輸出發現其為重設 kiero 密碼的指令，揭示了系統中存在 `john` 與 `kiero` 兩個帳戶並存在預設密碼概念，為後續爆破取得初始存取鋪路）。
     *   [[OSCP-C]]（在列舉 Linux 靶機時，發現 192.168.x.156 開啟了 UDP 161 SNMP 服務。使用 `snmpwalk` 配合 `public` 社群字串查詢 `NET-SNMP-EXTEND-MIB` 擴充組件，成功轉儲出系統重設密碼腳本的殘留參數，洩漏了本機用戶 `jack` 的明文密碼：`3PUKsX98BMupBiCf`，進而成功登入管理後台）。

@@ -47,3 +47,8 @@
 # 實戰關聯
 *   **靶機應用實例**：
     *   [[OSCP-C]]（在 Linux 外網主機 192.168.x.156 滲透中，攻擊者先透過 SNMPwalk 漏洞竊取了 `jack` 的密碼 `3PUKsX98BMupBiCf`，並登入 8083 Port 的 VestaCP。隨後在 Kali 本地執行 `vesta-rce-exploit.py` 腳本，提供 jack 的帳密，利用該漏洞成功以 root 權限在後台執行指令，直接獲取目標的最高系統 root 權限）。
+
+---
+
+## 🔗 資料來源 (References)
+* [VestaCP Authenticated RCE Exploit (GitHub)](https://github.com/CSpanias/vesta-rce-exploit/tree/main)

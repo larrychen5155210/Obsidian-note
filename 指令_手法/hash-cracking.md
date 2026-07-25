@@ -73,6 +73,21 @@
     john --wordlist=/usr/share/wordlists/rockyou.txt <hash_file>
     ```
 
+### 7. ZIP 加密壓縮檔 (zip2john) 破解
+當取得受密碼保護的 ZIP 壓縮檔（如備份檔 `sitebackup.zip`）時，可以使用 `zip2john` 工具提取壓縮檔內的 Hash，再利用 John 進行字典爆破。
+1. **將 ZIP 檔案轉換為 John 格式 Hash**：
+   ```bash
+   zip2john sitebackup3.zip > sitebackup3.hash
+   ```
+2. **使用 John 進行字典爆破**：
+   ```bash
+   john --wordlist=/usr/share/wordlists/rockyou.txt sitebackup3.hash
+   ```
+3. **顯示已破解之密碼紀錄**：
+   ```bash
+   john --show sitebackup3.hash
+   ```
+
 ---
 
 # 實戰關聯
@@ -83,3 +98,4 @@
     *   [[Laser]]（發起 Targeted Kerberoasting 取得 `boris.crawford` 的 TGS hash，使用 `hashcat -m 13100` 成功破解出 `zxcvbnm`）。
     *   [[Blogger]]（從 WordPress 資料庫的 `wp_users` 欄位提取出 phpass 雜湊，使用 `hashcat -m 400` 破解出明文密碼，藉此登入後台取得 Web Shell）。
     *   [[Potato]]（透過目錄走訪漏洞讀取到 `/etc/passwd` 檔案，發現 `webadmin` 的 `$1$` 開頭 md5crypt 雜湊，使用 `john`（對應 `hashcat -m 500`）成功破解出明文密碼 `dragon`，隨後以 SSH 成功登入）。
+    *   [[OSCP-A]]（從 Linux 獨立主機 `192.168.x.144` 下載敏感備份檔 `/opt/backup/sitebackup3.zip`，利用 `zip2john` 將壓縮檔轉換為 hash 後使用 `john` 配合 `rockyou.txt` 破解出密碼 `codeblue`，成功解壓並提取 Joomla 設定檔憑證）。

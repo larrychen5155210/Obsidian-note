@@ -4,39 +4,25 @@
     "type": "split",
     "children": [
       {
-        "id": "5f5f92b2709475e8",
+        "id": "98b7877ff38833d7",
         "type": "tabs",
         "children": [
           {
-            "id": "59ed8bbb42f23082",
+            "id": "989b5408324b5fbd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "指令_手法/hash-cracking.md",
+                "file": "OSCP_LAB/OSCP-B/OSCP-B.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "hash-cracking"
+              "title": "OSCP-B"
             }
           },
           {
-            "id": "2c39105859e275a4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "OSCP_LAB/OSCP-C/OSCP-C-Walkthrough.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "OSCP-C-Walkthrough"
-            }
-          },
-          {
-            "id": "3a7d0b3451e517e5",
+            "id": "67919024e1985567",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -50,21 +36,21 @@
             }
           },
           {
-            "id": "724a2b4054531ddd",
+            "id": "c349b8867cbb4800",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "指令_手法/service-binary-replacement.md",
+                "file": "OSCP_LAB/OSCP-B/OSCP-B-Walkthrough.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "service-binary-replacement"
+              "title": "OSCP-B-Walkthrough"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -106,7 +92,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "john",
+                "query": "tag:seimpersonateprivilege",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -246,34 +232,42 @@
       "templates:插入模板": false
     }
   },
-  "active": "3a7d0b3451e517e5",
+  "active": "67919024e1985567",
   "lastOpenFiles": [
-    "OSCP_LAB/OSCP-C/OSCP-C.md",
-    "指令_手法/service-binary-replacement.md",
-    "OSCP_LAB/OSCP-C/OSCP-C-Walkthrough.md",
-    "指令_手法/bash_history.md",
-    "指令_手法/powershell-history.md",
-    "指令_手法/hash-cracking.md",
-    "Proving Grounds Play/Potato/Potato-Walkthrough.md",
-    "Proving Grounds Play/Potato/Potato.md",
-    "Templates/指令手法模板.md",
-    "指令_手法/tar-wildcard.md",
-    "指令_手法/child-to-parent-trust.md",
-    "指令_手法/ad-acl-abuse.md",
-    "指令_手法/kerberoasting.md",
-    "Proving Grounds Play/Monitoring/Monitoring.md",
-    "OSCP_LAB/Beyond/Beyond.md",
-    "指令_手法/ssh-private-key.md",
-    "OSCP_LAB/Laser/Laser.md",
-    "Proving Grounds Play/Blogger/Blogger.md",
-    "指令_手法/as-rep-roasting.md",
-    "OSCP_LAB/Poseidon/Poseidon.md",
-    "Proving Grounds Play/Blogger/Blogger-Walkthrough.md",
-    "指令_手法/mysql.md",
-    "指令_手法/vesta-cp-rce.md",
-    "指令_手法/mobile-mouse-rce.md",
-    "指令_手法/exiftool.md",
+    "指令_手法/text4shell.md",
+    "指令_手法/jdwp-exploitation.md",
+    "OSCP_LAB/OSCP-B/OSCP-B.md",
+    "指令_手法/uac-bypass.md",
+    "指令_手法/freeswitch-rce.md",
+    "OSCP_LAB/OSCP-B/OSCP-B-Walkthrough.md",
+    "指令_手法/dirtypipe.md",
+    "指令_手法/ligolo-ng.md",
+    "指令_手法/seimpersonateprivilege.md",
     "指令_手法/snmp.md",
+    "OSCP_LAB/OSCP-C/OSCP-C-Walkthrough.md",
+    "OSCP_LAB/OSCP-B/image/Pasted image 20260724210045.png",
+    "OSCP_LAB/OSCP-B/image/Pasted image 20260724210023.png",
+    "OSCP_LAB/OSCP-B/image",
+    "OSCP_LAB/Beyond/Beyond.md",
+    "OSCP_LAB/Laser/Laser.md",
+    "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md",
+    "OSCP_LAB/OSCP-B",
+    "OSCP_LAB/OSCP-A/OSCP-A.md",
+    "OSCP_LAB/Laser/Laser-Walkthrough.md",
+    "OSCP_LAB/Poseidon/Poseidon-Walkthrough.md",
+    "OSCP_LAB/Zeus/Zeus-Walkthrough.md",
+    "OSCP_LAB/Beyond/Beyond-Walkthrough.md",
+    "指令_手法/aerospike-rce.md",
+    "OSCP_LAB/OSCP-A/image/Pasted image 20260724040344.png",
+    "OSCP_LAB/OSCP-A/image/Pasted image 20260724034530.png",
+    "指令_手法/mobile-mouse-rce.md",
+    "指令_手法/wifi-mouse-rce.md",
+    "指令_手法/vesta-cp-rce.md",
+    "OSCP_LAB/OSCP-C/OSCP-C.md",
+    "OSCP_LAB/OSCP-A/image",
+    "指令_手法/sebackupprivilege.md",
+    "指令_手法/hash-cracking.md",
+    "OSCP_LAB/OSCP-A",
     "OSCP_LAB/OSCP-C/image/SJfU5G1-zl.png",
     "OSCP_LAB/OSCP-C/image/H1f0YMJ-fl.png",
     "OSCP_LAB/OSCP-C/image/BJP-Yfybzx.png",
@@ -282,17 +276,9 @@
     "OSCP_LAB/OSCP-C/image/r18VV3aeGl.png",
     "OSCP_LAB/OSCP-C/image",
     "OSCP_LAB/OSCP-C",
-    "OSCP_LAB/Zeus/image/S1JXFYd-ze.png",
-    "OSCP_LAB/Zeus/image/Bkcyp_uWMx.png",
     "OSCP_LAB/Zeus/image",
     "OSCP_LAB/Zeus",
-    "OSCP_LAB/Poseidon/image/S1morAcZzg.png",
-    "OSCP_LAB/Poseidon/image/SyyOHA9bGx.png",
     "OSCP_LAB/Poseidon/image",
-    "OSCP_LAB/Poseidon",
-    "OSCP_LAB/Laser/image",
-    "OSCP_LAB/Laser",
-    "OSCP_LAB/Beyond/image",
-    "OSCP_LAB/Beyond"
+    "OSCP_LAB/Poseidon"
   ]
 }
