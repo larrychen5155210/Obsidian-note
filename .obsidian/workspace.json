@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "OSCP-A-Walkthrough"
             }
           },
           {
@@ -195,13 +195,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "README 的大綱"
+              "title": "OSCP-A-Walkthrough 的大綱"
             }
           },
           {
@@ -234,6 +234,7 @@
   },
   "active": "67919024e1985567",
   "lastOpenFiles": [
+    "README.md",
     "指令_手法/text4shell.md",
     "指令_手法/jdwp-exploitation.md",
     "OSCP_LAB/OSCP-B/OSCP-B.md",
@@ -266,7 +267,6 @@
     "OSCP_LAB/OSCP-C/OSCP-C.md",
     "OSCP_LAB/OSCP-A/image",
     "指令_手法/sebackupprivilege.md",
-    "指令_手法/hash-cracking.md",
     "OSCP_LAB/OSCP-A",
     "OSCP_LAB/OSCP-C/image/SJfU5G1-zl.png",
     "OSCP_LAB/OSCP-C/image/H1f0YMJ-fl.png",

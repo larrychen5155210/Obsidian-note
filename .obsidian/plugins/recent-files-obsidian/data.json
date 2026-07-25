@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "OSCP-A-Walkthrough",
+      "path": "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md"
+    },
+    {
       "basename": "README",
       "path": "README.md"
     },
@@ -55,10 +59,6 @@
     {
       "basename": "Laser",
       "path": "OSCP_LAB/Laser/Laser.md"
-    },
-    {
-      "basename": "OSCP-A-Walkthrough",
-      "path": "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md"
     },
     {
       "basename": "OSCP-A",
