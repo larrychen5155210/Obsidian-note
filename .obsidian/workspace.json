@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md",
-                "mode": "preview",
+                "file": "README.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OSCP-A-Walkthrough"
+              "title": "README"
             }
           },
           {
@@ -70,7 +70,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "檔案瀏覽器"
@@ -92,7 +94,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:seimpersonateprivilege",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -195,13 +197,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "OSCP-A-Walkthrough 的大綱"
+              "title": "大綱"
             }
           },
           {
@@ -234,39 +236,40 @@
   },
   "active": "67919024e1985567",
   "lastOpenFiles": [
-    "README.md",
-    "指令_手法/text4shell.md",
-    "指令_手法/jdwp-exploitation.md",
-    "OSCP_LAB/OSCP-B/OSCP-B.md",
-    "指令_手法/uac-bypass.md",
-    "指令_手法/freeswitch-rce.md",
+    "Windows手法/Windows Active Directory 驗證.md",
+    "未命名.canvas",
+    "Windows手法/Windows Active Directory 橫向移動.md",
+    "Windows手法/Windows 列舉.md",
+    "Windows手法/Windows 提權.md",
+    "Windows手法/Windows Active Directory 列舉.md",
+    "指令_手法/as-rep-roasting.md",
+    "指令_手法/dcom-lateral-movement.md",
+    "指令_手法/golden-ticket.md",
+    "指令_手法/pass-the-ticket.md",
+    "指令_手法/pass-the-hash.md",
+    "指令_手法/silver-ticket.md",
+    "指令_手法/ad-password-spraying.md",
+    "指令_手法/dcsync.md",
+    "指令_手法/ad-enumeration.md",
     "OSCP_LAB/OSCP-B/OSCP-B-Walkthrough.md",
-    "指令_手法/dirtypipe.md",
-    "指令_手法/ligolo-ng.md",
+    "指令_手法/ad-acl-abuse.md",
+    "指令_手法/aerospike-rce.md",
+    "指令_手法/dll-hijacking.md",
+    "指令_手法/wordpress.md",
+    "指令_手法/git-leakage.md",
+    "指令_手法/bloodhound.md",
+    "指令_手法/windows-enumeration.md",
+    "指令_手法/windows-scheduled-tasks.md",
     "指令_手法/seimpersonateprivilege.md",
-    "指令_手法/snmp.md",
-    "OSCP_LAB/OSCP-C/OSCP-C-Walkthrough.md",
+    "指令_手法/sebackupprivilege.md",
+    "Windows手法",
     "OSCP_LAB/OSCP-B/image/Pasted image 20260724210045.png",
     "OSCP_LAB/OSCP-B/image/Pasted image 20260724210023.png",
     "OSCP_LAB/OSCP-B/image",
-    "OSCP_LAB/Beyond/Beyond.md",
-    "OSCP_LAB/Laser/Laser.md",
-    "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md",
     "OSCP_LAB/OSCP-B",
-    "OSCP_LAB/OSCP-A/OSCP-A.md",
-    "OSCP_LAB/Laser/Laser-Walkthrough.md",
-    "OSCP_LAB/Poseidon/Poseidon-Walkthrough.md",
-    "OSCP_LAB/Zeus/Zeus-Walkthrough.md",
-    "OSCP_LAB/Beyond/Beyond-Walkthrough.md",
-    "指令_手法/aerospike-rce.md",
     "OSCP_LAB/OSCP-A/image/Pasted image 20260724040344.png",
     "OSCP_LAB/OSCP-A/image/Pasted image 20260724034530.png",
-    "指令_手法/mobile-mouse-rce.md",
-    "指令_手法/wifi-mouse-rce.md",
-    "指令_手法/vesta-cp-rce.md",
-    "OSCP_LAB/OSCP-C/OSCP-C.md",
     "OSCP_LAB/OSCP-A/image",
-    "指令_手法/sebackupprivilege.md",
     "OSCP_LAB/OSCP-A",
     "OSCP_LAB/OSCP-C/image/SJfU5G1-zl.png",
     "OSCP_LAB/OSCP-C/image/H1f0YMJ-fl.png",
@@ -278,7 +281,6 @@
     "OSCP_LAB/OSCP-C",
     "OSCP_LAB/Zeus/image",
     "OSCP_LAB/Zeus",
-    "OSCP_LAB/Poseidon/image",
-    "OSCP_LAB/Poseidon"
+    "OSCP_LAB/Poseidon/image"
   ]
 }

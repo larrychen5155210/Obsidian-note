@@ -32,7 +32,7 @@
     ]
   },
   "README.md": {
-    "scroll": 37.81578947368421,
+    "scroll": 34.87026066350711,
     "cursor": {
       "from": {
         "line": 21,
@@ -189,7 +189,7 @@
     ]
   },
   "Proving Grounds Play/InsanityHosting/InsanityHosting-Walkthrough.md": {
-    "scroll": 365.5410447761194,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 397,
@@ -789,7 +789,7 @@
     ]
   },
   "OSCP_LAB/Beyond/Beyond.md": {
-    "scroll": 30.022222222222222,
+    "scroll": 57.77777777777778,
     "cursor": {
       "from": {
         "line": 69,
@@ -831,7 +831,7 @@
     "expandedKeys": []
   },
   "指令_手法/wordpress.md": {
-    "scroll": 60.816326530612244,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 0,
@@ -901,7 +901,7 @@
     "expandedKeys": []
   },
   "指令_手法/file-upload.md": {
-    "scroll": 0,
+    "scroll": 38.892857142857146,
     "cursor": {
       "from": {
         "line": 0,
@@ -915,7 +915,7 @@
     "expandedKeys": []
   },
   "指令_手法/ffuf.md": {
-    "scroll": 0,
+    "scroll": 29,
     "cursor": {
       "from": {
         "line": 0,
@@ -1013,7 +1013,7 @@
     "expandedKeys": []
   },
   "指令_手法/ad-acl-abuse.md": {
-    "scroll": 18.718446601941746,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 0,
@@ -1069,7 +1069,7 @@
     "expandedKeys": []
   },
   "指令_手法/sebackupprivilege.md": {
-    "scroll": 23.339285714285715,
+    "scroll": 156.79464285714286,
     "cursor": {
       "from": {
         "line": 4,
@@ -1083,7 +1083,7 @@
     "expandedKeys": []
   },
   "指令_手法/seimpersonateprivilege.md": {
-    "scroll": 43.494599745870396,
+    "scroll": 34.20454545454545,
     "cursor": {
       "from": {
         "line": 56,
@@ -1111,7 +1111,7 @@
     "expandedKeys": []
   },
   "指令_手法/as-rep-roasting.md": {
-    "scroll": 17.022727272727273,
+    "scroll": 40.77272727272727,
     "cursor": {
       "from": {
         "line": 0,
@@ -1181,7 +1181,7 @@
     "expandedKeys": []
   },
   "OSCP_LAB/OSCP-C/OSCP-C.md": {
-    "scroll": 11.822660098522167,
+    "scroll": 41.56578947368421,
     "cursor": {
       "from": {
         "line": 54,
@@ -1195,7 +1195,7 @@
     "expandedKeys": []
   },
   "OSCP_LAB/OSCP-C/OSCP-C-Walkthrough.md": {
-    "scroll": 567.4499054820416,
+    "scroll": 805.3857142857142,
     "cursor": {
       "from": {
         "line": 811,
@@ -1209,7 +1209,7 @@
     "expandedKeys": []
   },
   "指令_手法/hash-cracking.md": {
-    "scroll": 65.265625,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 0,
@@ -1279,7 +1279,7 @@
     "expandedKeys": []
   },
   "指令_手法/powershell-history.md": {
-    "scroll": 12.23076923076923,
+    "scroll": 9.454545454545455,
     "cursor": {
       "from": {
         "line": 0,
@@ -1293,7 +1293,7 @@
     "expandedKeys": []
   },
   "指令_手法/service-binary-replacement.md": {
-    "scroll": 0,
+    "scroll": 67.92307692307692,
     "cursor": {
       "from": {
         "line": 30,
@@ -1363,7 +1363,7 @@
     "expandedKeys": []
   },
   "指令_手法/aerospike-rce.md": {
-    "scroll": 35.194188518781004,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 8,
@@ -1377,7 +1377,7 @@
     "expandedKeys": []
   },
   "指令_手法/git-leakage.md": {
-    "scroll": 24.604938271604937,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 0,
@@ -1405,7 +1405,7 @@
     "expandedKeys": []
   },
   "OSCP_LAB/OSCP-A/OSCP-A.md": {
-    "scroll": 41.02272727272727,
+    "scroll": 51.84,
     "cursor": {
       "from": {
         "line": 19,
@@ -1419,7 +1419,7 @@
     "expandedKeys": []
   },
   "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md": {
-    "scroll": 881.4,
+    "scroll": 362.2741935483871,
     "cursor": {
       "from": {
         "line": 1446,
@@ -1532,6 +1532,202 @@
   },
   "指令_手法/uac-bypass.md": {
     "scroll": 39.06976744186046,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "指令_手法/exiftool.md": {
+    "scroll": 29.953488372093023,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "CLAUDE.md": {
+    "scroll": 23.08888888888889,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Proving Grounds Play/Amaterasu/Amaterasu.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Proving Grounds Play/Amaterasu/Amaterasu-Walkthrough.md": {
+    "scroll": 236.94244604316546,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Windows手法/Windows提權.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "指令_手法/windows-scheduled-tasks.md": {
+    "scroll": 40.48837209302326,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Windows手法/Windows列舉.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "指令_手法/windows-enumeration.md": {
+    "scroll": 89.76785714285714,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Windows手法/Windows Active Directory 列舉.md": {
+    "scroll": 237,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "指令_手法/ad-enumeration.md": {
+    "scroll": 38,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Windows手法/Windows Active Directory 驗證.md": {
+    "scroll": 78.29850746268657,
+    "cursor": {
+      "from": {
+        "line": 575,
+        "ch": 1
+      },
+      "to": {
+        "line": 601,
+        "ch": 4
+      }
+    },
+    "expandedKeys": []
+  },
+  "指令_手法/ad-password-spraying.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 52,
+        "ch": 28
+      },
+      "to": {
+        "line": 52,
+        "ch": 28
+      }
+    },
+    "expandedKeys": []
+  },
+  "指令_手法/silver-ticket.md": {
+    "scroll": 40.47826086956522,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Windows手法/Windows Active Directory 橫向移動.md": {
+    "scroll": 809.3663366336634,
     "cursor": {
       "from": {
         "line": 0,

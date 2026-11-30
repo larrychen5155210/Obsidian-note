@@ -38,6 +38,24 @@ type "C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSRead
 
 ---
 
+### 3. 執行中歷程與轉錄日誌 (Transcripts)
+除了 PSReadLine 歷史紀錄外，PowerShell 的轉錄功能或歷史命令也可能留下機敏資訊：
+```powershell
+# 查詢當前 Session 歷史
+Get-History
+
+# 搜尋轉錄日誌檔案 (常見存放於公用或暫存目錄)
+Get-ChildItem -Path "C:\Users\Public\Transcripts" -Filter *.txt -Recurse -ErrorAction SilentlyContinue
+type "C:\Users\Public\Transcripts\transcript01.txt"
+```
+> [!NOTE]
+> 若管理者曾使用 `Start-Transcript` 記錄連線操作（如 `Enter-PSSession` 帶入 `$cred` 憑證），轉錄檔案中常會記錄明文密碼或安全字串宣告，可直接提取用於 Evil-WinRM 等遠端連線。
+
+---
+
 # 實戰關聯
+*   **靶機應用實例**：
+    *   [[../Windows手法/Windows 列舉]]（檢視目標主機上 `C:\Users\dave` 的 `ConsoleHost_history.txt` 與轉錄日誌 `transcript01.txt`，發現管理員配置 KeePass 與使用 `Enter-PSSession` 建立連線時所輸入的明文密碼，成功橫向移動取得高權限帳戶身分）。
+    *   [[../Windows手法/Windows 提權]]（包含歷史命令憑證洩漏利用）。
 *   **靶機應用實例**：
     *   [[OSCP-C]]（在域成員主機 MS01 (192.168.x.153) 上，攻擊者取得本機管理員權限後，讀取了管理員的 PowerShell 歷史紀錄檔案 `ConsoleHost_history.txt`。在歷史命令中發現管理員曾執行過 `C:\users\support\admintool.exe hghgib6vHT3bVWf cmd`，其中參數帶有另一組管理員明文密碼：**`hghgib6vHT3bVWf`**。攻擊者隨後利用此憑證成功登入了內網成員主機 MS02 (10.10.x.154)）。

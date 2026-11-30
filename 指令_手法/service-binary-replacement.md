@@ -24,6 +24,12 @@
     ```powershell
     Get-CimInstance -ClassName win32_service | Select Name,State,StartName,PathName | Where-Object {$_.State -like 'Running' -and $_.PathName -notmatch '^"?C:\\Windows\\'}
     ```
+*   **WinRM 環境下透過註冊表查詢服務**：
+    若 WinRM 阻擋了 WMI/CIM 查詢，可直接從登錄檔列舉非預設服務：
+    ```powershell
+    Get-ItemProperty "HKLM:\SYSTEM\CurrentControlSet\Services\*" | Where-Object { $_.ImagePath -and $_.ImagePath -notmatch 'system32' -and $_.ImagePath -notmatch '\\SystemRoot\\' -and $_.ImagePath -notmatch '\\Windows\\' -and $_.ImagePath -notmatch 'drivers' -and $_.Start -eq 2 } | Select-Object PSChildName, ImagePath
+    ```
+
 *   **檢查特定執行檔的 ACL 權限**：
     ```cmd
     icacls "C:\Program Files\MilleGPG5\GPGService.exe"
@@ -75,7 +81,32 @@
 
 ---
 
+### 3. 無法手動重啟服務時的替代方案 (StartMode 與 SeShutdownPrivilege)
+若一般使用者對目標服務執行檔具有修改權限，但缺乏 `net stop` / `net start` 的控制權限：
+1. 查詢服務啟動模式是否為自動啟動 (`Auto`)：
+   ```powershell
+   Get-CimInstance -ClassName win32_service | Select-Object Name, StartMode | Where-Object { $_.Name -like '<ServiceName>' }
+   ```
+2. 檢查使用者是否具有關機/重啟特權 (`SeShutdownPrivilege`)：
+   ```cmd
+   whoami /priv
+   ```
+3. 若為 `Auto` 且具備重啟特權，替換二進位檔案後直接重啟整台主機觸發：
+   ```cmd
+   shutdown /r /t 0
+   ```
+
+### 4. 使用 PowerUp.ps1 自動化列舉
+```powershell
+. .\PowerUp.ps1
+Get-ModifiableServiceFile
+```
+
+---
+
 # 實戰關聯
+*   **靶機應用實例**：
+    *   [[../Windows手法/Windows 提權]]（列舉服務發現 XAMPP 之 `mysql` 服務以 `LocalSystem` 權限執行，且執行檔 `C:\xampp\mysql\bin\mysqld.exe` 允許 `BUILTIN\Users` 完全存取 `(F)`。由於無法直接重啟服務，利用該服務為自動啟動且使用者具備 `SeShutdownPrivilege`，替換惡意 `adduser.exe` 後重啟系統，成功新增本機管理員帳號）。
 *   **靶機應用實例**：
     *   [[OSCP-B]]（在 192.168.x.151 Windows 獨立主機上取得 `oscp\chris` 權限後，列出非系統服務發現以 `LocalSystem` 權限運行的 `KiteService` 服務。經檢查 `chris` 對其執行路徑 `C:\program files\Kite\KiteService.exe` 具備 `(M)` 修改寫入權限。攻擊者生成惡意的 `KiteService.exe`，替換該執行檔後利用 `net stop`/`net start KiteService` 成功觸發反彈 Shell 取得 `SYSTEM` 權限）。
     *   [[OSCP-C]]（在獲取普通用戶 `tim` 的 winrm shell 後，列舉系統服務發現 `GPGOrchestrator` 以 `LocalSystem` 權限運行，且普通用戶組對其執行檔 `C:\Program Files\MilleGPG5\GPGService.exe` 具有 `(M)` 修改權限。攻擊者生成同名的 msfvenom shell exe，替換原本的執行檔並利用 `net stop`/`net start` 重啟服務，成功取得系統最高的 `SYSTEM` 權限 Shell）。

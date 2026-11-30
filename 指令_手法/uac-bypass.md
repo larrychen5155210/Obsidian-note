@@ -19,6 +19,18 @@
 
 ---
 
+### 🛡️ 橫向移動與協定對 Remote UAC 的行為差異
+在內網滲透橫向移動時，不同的工具與通訊協定受 Remote UAC 的影響有所不同：
+*   **WMI / SMB / PsExec**：
+    *   受 Remote UAC 限制。
+    *   **本機管理員 (RID 500 `Administrator`)**：不受限制，可直接獲得高權限存取。
+    *   **網域使用者 (Domain User 且為本地管理者群組)**：不受限制，直接擁有完整管理員權限。
+    *   **本機一般管理員 (非 RID 500)**：會被過濾權限（無法寫入 `ADMIN$`、無法遠端執行高權限命令），需透過修改 `LocalAccountTokenFilterPolicy=1` 解除限制。
+*   **WinRM (PowerShell Remoting / Evil-WinRM)**：
+    *   **預設不受 Remote UAC 限制**。只要該帳號名列於目標主機的 `BUILTIN\Administrators` 或 `Remote Management Users` 群組中，皆可直接連入並具備完整特權。
+
+---
+
 ## 🛠️ 常見利用與繞過技巧
 
 ### 1. 漏洞檢測 / 資訊收集
@@ -48,4 +60,5 @@
 
 # 實戰關聯
 *   **靶機應用實例**：
+    *   [[Windows Active Directory 橫向移動]]（在進行 WMI 與 PsExec 橫向移動時，分析 Remote UAC 限制對 Domain User 與 Local Administrator 的不同行為模式，並選擇使用不受限制的 WinRM 或修改註冊表達成遠端執行）。
     *   [[OSCP-B]]（在內網橫向移動至 MS02 `10.10.63.148` 時，透過 MSSQL `xp_cmdshell` 配合 `PrintSpoofer64.exe` 以 SYSTEM 權限建立了本地管理員 `admin:password`。但嘗試在攻擊機使用 `impacket-psexec` 登入時遭到 Remote UAC 限制阻擋（提示 `ADMIN$` 不可寫）。利用 PrintSpoofer 修改 MS02 註冊表 `LocalAccountTokenFilterPolicy` 為 `1` 後，順利以 `impacket-psexec` 接管 MS02 SYSTEM 權限並轉儲 SAM/SYSTEM hashes）。

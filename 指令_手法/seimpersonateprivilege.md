@@ -51,6 +51,7 @@ Get-Service spooler
 
 # 實戰關聯
 *   **靶機應用實例**：
+    *   [[../Windows手法/Windows 提權]]（列舉使用者特權發現具備 `SeImpersonatePrivilege`，可搭配 PrintSpoofer 或 Potato 系列工具劫持高權限具名管道模擬本地 SYSTEM 令牌）。
     *   [[Poseidon]]（使用 WinRM 登入 `GYOZA` 主機後，發現普通帳戶 `Eric.Wallows` 擁有 `SeImpersonatePrivilege` 權限。確認 spooler 服務為 Running 狀態後，上傳並執行 `PrintSpoofer64.exe` 配合 PowerShell 反彈 Shell，成功在 Kali 攻擊機端接回 `nt authority\system` 權限的 Shell）。
     *   [[OSCP-A]]（使用 SSH/WinRM 登入 `MS01` 主機後，發現帳戶 `eric.wallows` 具備 `SeImpersonatePrivilege` 權限。確認 spooler 服務為 Running 狀態後，上傳並執行 `PrintSpoofer64.exe` 成功提權至 `nt authority\system`）。
     *   [[OSCP-B]]（在外網網域進入點 MS01 上，使用 `Eric.Wallows` WinRM 登入後利用 `PrintSpoofer64.exe` 成功提權至 `nt authority\system`。另外在橫向移動至內網 MS02 主機後，藉由 MSSQL 的 `xp_cmdshell` 發現其以 `mssql` 服務帳戶運行且具備 `SeImpersonatePrivilege`，再次利用上傳的 `PrintSpoofer64.exe` 提權至 SYSTEM 並修改註冊表繞過 UAC 限制）。

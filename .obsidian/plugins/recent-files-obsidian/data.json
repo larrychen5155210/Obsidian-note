@@ -1,12 +1,144 @@
 {
   "recentFiles": [
     {
+      "basename": "README",
+      "path": "README.md"
+    },
+    {
+      "basename": "Windows Active Directory 驗證",
+      "path": "Windows手法/Windows Active Directory 驗證.md"
+    },
+    {
+      "basename": "Windows Active Directory 橫向移動",
+      "path": "Windows手法/Windows Active Directory 橫向移動.md"
+    },
+    {
+      "basename": "Windows 列舉",
+      "path": "Windows手法/Windows 列舉.md"
+    },
+    {
+      "basename": "Windows 提權",
+      "path": "Windows手法/Windows 提權.md"
+    },
+    {
+      "basename": "Windows Active Directory 列舉",
+      "path": "Windows手法/Windows Active Directory 列舉.md"
+    },
+    {
+      "basename": "as-rep-roasting",
+      "path": "指令_手法/as-rep-roasting.md"
+    },
+    {
+      "basename": "silver-ticket",
+      "path": "指令_手法/silver-ticket.md"
+    },
+    {
+      "basename": "ad-password-spraying",
+      "path": "指令_手法/ad-password-spraying.md"
+    },
+    {
+      "basename": "ad-enumeration",
+      "path": "指令_手法/ad-enumeration.md"
+    },
+    {
+      "basename": "OSCP-B-Walkthrough",
+      "path": "OSCP_LAB/OSCP-B/OSCP-B-Walkthrough.md"
+    },
+    {
+      "basename": "ad-acl-abuse",
+      "path": "指令_手法/ad-acl-abuse.md"
+    },
+    {
+      "basename": "aerospike-rce",
+      "path": "指令_手法/aerospike-rce.md"
+    },
+    {
+      "basename": "dll-hijacking",
+      "path": "指令_手法/dll-hijacking.md"
+    },
+    {
+      "basename": "wordpress",
+      "path": "指令_手法/wordpress.md"
+    },
+    {
+      "basename": "git-leakage",
+      "path": "指令_手法/git-leakage.md"
+    },
+    {
+      "basename": "windows-enumeration",
+      "path": "指令_手法/windows-enumeration.md"
+    },
+    {
+      "basename": "windows-scheduled-tasks",
+      "path": "指令_手法/windows-scheduled-tasks.md"
+    },
+    {
+      "basename": "seimpersonateprivilege",
+      "path": "指令_手法/seimpersonateprivilege.md"
+    },
+    {
+      "basename": "sebackupprivilege",
+      "path": "指令_手法/sebackupprivilege.md"
+    },
+    {
+      "basename": "powershell-history",
+      "path": "指令_手法/powershell-history.md"
+    },
+    {
+      "basename": "service-binary-replacement",
+      "path": "指令_手法/service-binary-replacement.md"
+    },
+    {
+      "basename": "ffuf",
+      "path": "指令_手法/ffuf.md"
+    },
+    {
+      "basename": "hash-cracking",
+      "path": "指令_手法/hash-cracking.md"
+    },
+    {
+      "basename": "Beyond",
+      "path": "OSCP_LAB/Beyond/Beyond.md"
+    },
+    {
+      "basename": "Amaterasu-Walkthrough",
+      "path": "Proving Grounds Play/Amaterasu/Amaterasu-Walkthrough.md"
+    },
+    {
+      "basename": "Amaterasu",
+      "path": "Proving Grounds Play/Amaterasu/Amaterasu.md"
+    },
+    {
+      "basename": "file-upload",
+      "path": "指令_手法/file-upload.md"
+    },
+    {
       "basename": "OSCP-A-Walkthrough",
       "path": "OSCP_LAB/OSCP-A/OSCP-A-Walkthrough.md"
     },
     {
-      "basename": "README",
-      "path": "README.md"
+      "basename": "OSCP-A",
+      "path": "OSCP_LAB/OSCP-A/OSCP-A.md"
+    },
+    {
+      "basename": "CLAUDE",
+      "path": "CLAUDE.md"
+    },
+    {
+      "basename": "InsanityHosting-Walkthrough",
+      "path": "Proving Grounds Play/InsanityHosting/InsanityHosting-Walkthrough.md"
+    },
+    {
+      "basename": "OSCP-C-Walkthrough",
+      "path": "OSCP_LAB/OSCP-C/OSCP-C-Walkthrough.md"
+    },
+    {
+      "basename": "OSCP-C",
+      "path": "OSCP_LAB/OSCP-C/OSCP-C.md"
+    },
+    {
+      "basename": "exiftool",
+      "path": "指令_手法/exiftool.md"
     },
     {
       "basename": "text4shell",
@@ -29,10 +161,6 @@
       "path": "指令_手法/freeswitch-rce.md"
     },
     {
-      "basename": "OSCP-B-Walkthrough",
-      "path": "OSCP_LAB/OSCP-B/OSCP-B-Walkthrough.md"
-    },
-    {
       "basename": "dirtypipe",
       "path": "指令_手法/dirtypipe.md"
     },
@@ -41,28 +169,12 @@
       "path": "指令_手法/ligolo-ng.md"
     },
     {
-      "basename": "seimpersonateprivilege",
-      "path": "指令_手法/seimpersonateprivilege.md"
-    },
-    {
       "basename": "snmp",
       "path": "指令_手法/snmp.md"
     },
     {
-      "basename": "OSCP-C-Walkthrough",
-      "path": "OSCP_LAB/OSCP-C/OSCP-C-Walkthrough.md"
-    },
-    {
-      "basename": "Beyond",
-      "path": "OSCP_LAB/Beyond/Beyond.md"
-    },
-    {
       "basename": "Laser",
       "path": "OSCP_LAB/Laser/Laser.md"
-    },
-    {
-      "basename": "OSCP-A",
-      "path": "OSCP_LAB/OSCP-A/OSCP-A.md"
     },
     {
       "basename": "Laser-Walkthrough",
@@ -81,124 +193,8 @@
       "path": "OSCP_LAB/Beyond/Beyond-Walkthrough.md"
     },
     {
-      "basename": "aerospike-rce",
-      "path": "指令_手法/aerospike-rce.md"
-    },
-    {
       "basename": "Pasted image 20260724040344",
       "path": "OSCP_LAB/OSCP-A/image/Pasted image 20260724040344.png"
-    },
-    {
-      "basename": "Pasted image 20260724034530",
-      "path": "OSCP_LAB/OSCP-A/image/Pasted image 20260724034530.png"
-    },
-    {
-      "basename": "mobile-mouse-rce",
-      "path": "指令_手法/mobile-mouse-rce.md"
-    },
-    {
-      "basename": "wifi-mouse-rce",
-      "path": "指令_手法/wifi-mouse-rce.md"
-    },
-    {
-      "basename": "vesta-cp-rce",
-      "path": "指令_手法/vesta-cp-rce.md"
-    },
-    {
-      "basename": "OSCP-C",
-      "path": "OSCP_LAB/OSCP-C/OSCP-C.md"
-    },
-    {
-      "basename": "sebackupprivilege",
-      "path": "指令_手法/sebackupprivilege.md"
-    },
-    {
-      "basename": "hash-cracking",
-      "path": "指令_手法/hash-cracking.md"
-    },
-    {
-      "basename": "powershell-history",
-      "path": "指令_手法/powershell-history.md"
-    },
-    {
-      "basename": "Poseidon",
-      "path": "OSCP_LAB/Poseidon/Poseidon.md"
-    },
-    {
-      "basename": "git-leakage",
-      "path": "指令_手法/git-leakage.md"
-    },
-    {
-      "basename": "nagios-rce",
-      "path": "指令_手法/nagios-rce.md"
-    },
-    {
-      "basename": "php-type-juggling",
-      "path": "指令_手法/php-type-juggling.md"
-    },
-    {
-      "basename": "sudo",
-      "path": "指令_手法/sudo.md"
-    },
-    {
-      "basename": "suid",
-      "path": "指令_手法/suid.md"
-    },
-    {
-      "basename": "tar-wildcard",
-      "path": "指令_手法/tar-wildcard.md"
-    },
-    {
-      "basename": "service-binary-replacement",
-      "path": "指令_手法/service-binary-replacement.md"
-    },
-    {
-      "basename": "InsanityHosting-Walkthrough",
-      "path": "Proving Grounds Play/InsanityHosting/InsanityHosting-Walkthrough.md"
-    },
-    {
-      "basename": "InsanityHosting",
-      "path": "Proving Grounds Play/InsanityHosting/InsanityHosting.md"
-    },
-    {
-      "basename": "sqli",
-      "path": "指令_手法/sqli.md"
-    },
-    {
-      "basename": "bash_history",
-      "path": "指令_手法/bash_history.md"
-    },
-    {
-      "basename": "Potato-Walkthrough",
-      "path": "Proving Grounds Play/Potato/Potato-Walkthrough.md"
-    },
-    {
-      "basename": "Potato",
-      "path": "Proving Grounds Play/Potato/Potato.md"
-    },
-    {
-      "basename": "指令手法模板",
-      "path": "Templates/指令手法模板.md"
-    },
-    {
-      "basename": "child-to-parent-trust",
-      "path": "指令_手法/child-to-parent-trust.md"
-    },
-    {
-      "basename": "ad-acl-abuse",
-      "path": "指令_手法/ad-acl-abuse.md"
-    },
-    {
-      "basename": "kerberoasting",
-      "path": "指令_手法/kerberoasting.md"
-    },
-    {
-      "basename": "Monitoring",
-      "path": "Proving Grounds Play/Monitoring/Monitoring.md"
-    },
-    {
-      "basename": "ssh-private-key",
-      "path": "指令_手法/ssh-private-key.md"
     }
   ],
   "omittedPaths": [],
