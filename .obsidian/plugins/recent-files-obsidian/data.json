@@ -1,6 +1,26 @@
 {
   "recentFiles": [
     {
+      "basename": "web-fuzzing",
+      "path": "指令_手法/web-fuzzing.md"
+    },
+    {
+      "basename": "Stapler",
+      "path": "Proving Grounds Play/Stapler/Stapler.md"
+    },
+    {
+      "basename": "cron-job",
+      "path": "指令_手法/cron-job.md"
+    },
+    {
+      "basename": "ssh-bruteforce",
+      "path": "指令_手法/ssh-bruteforce.md"
+    },
+    {
+      "basename": "Stapler-Walkthrough",
+      "path": "Proving Grounds Play/Stapler/Stapler-Walkthrough.md"
+    },
+    {
       "basename": "README",
       "path": "README.md"
     },
@@ -179,22 +199,6 @@
     {
       "basename": "Laser-Walkthrough",
       "path": "OSCP_LAB/Laser/Laser-Walkthrough.md"
-    },
-    {
-      "basename": "Poseidon-Walkthrough",
-      "path": "OSCP_LAB/Poseidon/Poseidon-Walkthrough.md"
-    },
-    {
-      "basename": "Zeus-Walkthrough",
-      "path": "OSCP_LAB/Zeus/Zeus-Walkthrough.md"
-    },
-    {
-      "basename": "Beyond-Walkthrough",
-      "path": "OSCP_LAB/Beyond/Beyond-Walkthrough.md"
-    },
-    {
-      "basename": "Pasted image 20260724040344",
-      "path": "OSCP_LAB/OSCP-A/image/Pasted image 20260724040344.png"
     }
   ],
   "omittedPaths": [],
