@@ -131,4 +131,5 @@ ffuf -u "http://<Target-IP>/welcome.php?FUZZ=../../../../../../etc/passwd" -w /u
     *   [[Potato]]（使用 `gobuster` 爆破發現敏感目錄 `/admin` 管理員登入頁面）。
     *   [[SoSimple]]（使用 `feroxbuster` 搭配 `-d 2 -s 200` 爆破出 WordPress 目錄結構與特有路徑）。
     *   [[Stapler]]（使用 `dirsearch` 對 HTTPS 12380 Port 掃描發現 `/robots.txt`，進而找出 `/blogblog/` WordPress 網站）。
+    *   [[Tre]]（使用 `feroxbuster` / `ffuf` 目錄爆破發現 `/mantisbt/config/a.txt` 資料庫設定檔與 `/adminer.php` 登入介面）。
     *   [[Vegeta1]]（使用 `gobuster` 搭配 `DirBuster-2007_directory-list-lowercase-2.3-medium.txt` 發現隱藏路徑 `/bulma/`）。

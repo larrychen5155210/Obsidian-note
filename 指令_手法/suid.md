@@ -103,8 +103,20 @@ gdb -nx -ex 'python print(open("/path/to/file").read())' -ex quit
 
 ---
 
+## 💥 find / nano SUID 權限逃逸 (GTFOBins)
+當 `/usr/bin/find` 或 `/usr/bin/nano` 被賦予 `SUID` 權限且擁有者為 `root` 時，可直接利用 GTFOBins 進行提權：
+*   **`find` 執行特權 Shell**：
+    ```bash
+    find . -exec /bin/sh -p \; -quit
+    ```
+*   **`nano` 編輯系統檔案（如 `/etc/passwd`、`/etc/shadow`）**：
+    使用 `nano /etc/passwd` 新增 UID 為 `0` 的高權限帳號後，再以 `su` 切換至該帳號取得 `root` 權限。
+
+---
+
 # 實戰關聯
 *   **靶機應用實例**：
     *   [[Election1]] (利用 SUID Serv-U FTP Server 溢出提權)
     *   [[Gaara]] (利用 SUID `gdb` 進行特權提升取得 root Shell)
     *   [[OSCP-A]] (利用 SUID `/usr/bin/screen-4.5.0` 搭配 `/etc/ld.so.preload` 覆寫取得 root 權限)
+    *   [[Tre]] (透過可寫腳本 `/usr/bin/check-system` 為 `/usr/bin/find` 或 `/usr/bin/nano` 加上 SUID 權限後，利用 GTFOBins 取得 root 權限)

@@ -56,3 +56,4 @@ su newroot
 *   **靶機應用實例**：
     *   [[Vegeta1]]（利用 /etc/passwd 對 all users 可寫 the 漏洞，追加 `newroot` 使用者完成提權）。
     *   [[DC-9]]（利用使用者 `fredf` 擁有的 sudo 權限執行客製化二進制檔案 `/opt/devstuff/dist/test/test`，該程式能以 root 權限將任意檔案內容追加寫入另一個檔案，藉此將偽造的特權使用者紀錄追加寫入到 `/etc/passwd` 中取得 root 權限）。
+    *   [[Tre]]（將 `/usr/bin/nano` 賦予 SUID 權限後，使用 `nano` 編輯 `/etc/passwd` 與 `/etc/shadow` 新增 UID `0` 的 `root2` 帳號並以 `su root2` 提權至 `root`）。
